@@ -1,6 +1,6 @@
 # SnakeBattle Backend
 
-[![CI Backend](https://github.com/lyupengze/snake-backend/actions/workflows/ci-backend.yml/badge.svg)](https://github.com/lyupengze/snake-backend/actions/workflows/ci-backend.yml)
+[![CI Backend](https://github.com/SpamtoNEO/snake-backend/actions/workflows/ci-backend.yml/badge.svg)](https://github.com/SpamtoNEO/snake-backend/actions/workflows/ci-backend.yml)
 [![C++17](https://img.shields.io/badge/C%2B%2B-17-blue.svg)](https://isocpp.org/)
 [![Crow](https://img.shields.io/badge/Crow-1.3.5-green.svg)](https://github.com/CrowCpp/Crow)
 [![SQLite](https://img.shields.io/badge/SQLite-3-blue.svg)](https://www.sqlite.org/)
@@ -11,8 +11,8 @@
 
 - 线上站点：<https://snakebattle.cn>
 - 线上 API：<https://snakebattle.cn/api>
-- 前端仓库：<https://github.com/lyupengze/snake-frontend>
-- 后端仓库：<https://github.com/lyupengze/snake-backend>
+- 前端仓库：<https://github.com/SpamtoNEO/snake-frontend>
+- 后端仓库：<https://github.com/SpamtoNEO/snake-backend>
 
 ## 职责
 
@@ -398,8 +398,8 @@ snake/
 
 ## 相关仓库
 
-- 前端：<https://github.com/lyupengze/snake-frontend>
-- 后端：<https://github.com/lyupengze/snake-backend>
+- 前端：<https://github.com/SpamtoNEO/snake-frontend>
+- 后端：<https://github.com/SpamtoNEO/snake-backend>
 - 展示站：<https://snakebattle.cn>
 
 ## License
